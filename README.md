@@ -52,5 +52,6 @@ You can share Bone Bucks with `!share` Command.
 - Command must match the pattern `!share AMOUNT with USERNAME`
 - You can only share/receive 200 BB per day.
 - Share Limit resets every day.
+- Only new users will get first chat bonus, others whose account was deleted will only get 100 BB.
 
 ## **IF YOU DON'T COME TO STREAM FOR 15 DAYS, YOUR ACCOUNT WILL BE DELETED**
