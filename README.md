@@ -23,6 +23,7 @@
 | `!share AMOUNT with USERNAME` | Share BoneBucks with your friends |
 | `!updatename` | Updates `USERNAME` in database if changed |
 | `!tts MESSAGE` | David's GF (Heart) reads your chat **(COST: 200)** |
+| `!top` | Gives list of top 5 rich people. |
 
 > ### Example: !redeem absolute cinema
 
